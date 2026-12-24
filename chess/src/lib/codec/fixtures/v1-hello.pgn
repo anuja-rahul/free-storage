@@ -1,0 +1,66 @@
+[Event "hello.txt (1/3)"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "1"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. a3 h6 2. b4 b5 3. Nf3 c5 4. d4 c4 5. d5 Nf6 6. Nh4 Na6 7. Nf5 Nh5 8. Nxh6 Qa5
+9. Nc3 Nf6 10. h4 Rh7 11. Bb2 Ng4 12. Nxf7 Nxb4 13. Ng5 d6 14. Kd2 Be6 15. h5 g6
+16. e3 Bf5 17. Rc1 Nc6 18. f3 O-O-O 19. Nxh7 Qb6 20. Ke2 Bxc2 21. Qe1 Kb8 22.
+Nxb5 Na5 23. e4 Qd4 24. Nxa7 Bd1+ 25. Rxd1 Nb7 26. hxg6 Qd2+ 27. Rxd2 Rd7 28.
+Bd4 Ka8 29. Be5 dxe5 30. Rg1 Kxa7 31. g3 Nf6 32. Rd1 Na5 33. Rd3 Bg7 34. Qf2+
+Kb8 35. a4 Ng4 36. Kd1 Bf6 37. fxg4 Kc7 38. Qd4 Kd6 39. Rc3 exd4 40. Rh1 Ra7 41.
+Rh4 Nc6 42. Nxf6 e5 43. Rc2 Rf7 44. Nh5 Rf2 45. a5 Rf7 46. Rh3 Ra7 47. Rf2 Nxa5
+48. Re2 Kc5 49. Kc2 Nb3 50. Reh2 Na1+ 51. Kd2 Ra5 52. Kd1 c3 53. Bd3 Ra4 54. Rb2
+Ra6 55. Rbh2 Nb3 56. d6 Ra5 57. Ba6 Kxd6 58. Ke2 c2 59. g5 Kc5 60. Kf2 Ra4 61.
+Bc4 Na5 62. Kg1 Rb4 63. g4 Rb2 64. Bg8 Rb4 65. Rh4 c1=N 66. Rf2 Rc4 67. Rf6 Ne2+
+68. Kg2 Kb4 69. Rb6+ Kc5 70. Bxc4 Kxb6 71. Ba2 Kc5 72. Kh1 Nc6 73. Kg2 Nb4 74.
+Nf6 Nd5 75. Ng8 Ndc3 76. Rh1 Nb1 77. Rc1+ Kb4 78. Kh1 Ng1 79. Ne7 Nh3 80. Rc3 d3
+81. Be6 Nf4 82. Ng8 d2 83. Bd5 Ne6 84. Kg1 Ka4 85. Rd3 d1=N 86. Kg2 Nd8 87. Be6
+Nbc3 88. Kh1 Nb7 89. g7 Nc5 *
+
+[Event "hello.txt (2/3)"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "2"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. Nc3 a6 2. g3 f5 3. b3 Nh6 4. Nf3 Kf7 5. Bh3 Ng8 6. Bf1 b6 7. Nb5 c5 8. Ba3
+Nc6 9. Bh3 Kg6 10. d3 Bb7 11. Na7 Nf6 12. g4 Ne5 13. Nd4 Nf3+ 14. Kf1 c4 15. Bd6
+Ne5 16. Kg1 Bc8 17. Bf1 Nf3+ 18. Nxf3 Bb7 19. Nh4+ Kh6 20. Bb8 Ne8 21. Nxf5+ Kg5
+22. Qd2+ Kf6 23. Nd6 h5 24. Re1 Kg6 25. a4 Be4 26. Qg5+ Kh7 27. Nxc4 Nd6 28.
+Qxg7+ Kxg7 29. Rd1 Qc7 30. a5 Qc8 31. Nb2 Rg8 32. c4 Bb7 33. Rb1 Qxb8 34. Bh3
+Nf7 35. axb6 h4 36. Rc1 e6 37. Rc3 Bf3 38. d4 d6 39. Bf1 Nh6 40. d5 Qxb6 41. Rc1
+Nf7 42. e3 Qa5 43. h3 Qc5 44. Nd1 Bg2 45. Nc8 Rb8 46. Nb2 Be4 47. Nd1 Qb6 48.
+Rc3 Ra8 49. Bg2 Qc5 50. Nb2 Bg6 51. e4 Nh8 52. g5 Be8 53. Na7 Qb5 54. Kh2 Kf7
+55. cxb5 Kg6 56. Rcc1 Rc8 57. Nc4 exd5 58. Rhd1 Nf7 59. e5 Kg7 60. Nb2 Nh6 61.
+exd6 Rc5 62. Rc3 Be7 63. Rb1 Rxc3 64. d7 Rd3 65. g6 axb5 66. Kh1 Rh8 67. Na4 Bf6
+68. Rc1 Nf5 69. d8=B Rxb3 70. Bxf6+ Kxg6 71. Rc3 Rg8 72. Bd8 Nh6 73. Bf3 Bf7 74.
+Bc7 Re8 75. Rc4 Rg8 76. Nb2 Rg7 77. Ra4 Be8 78. Nc6 Ra3 79. Ne7+ Kf6 80. Bb6
+Rxe7 81. Nc4 Rb3 82. Ne5 Kxe5 83. Bd4+ Kf4 84. Rb4 Rb2 85. Rc4 Bc6 *
+
+[Event "hello.txt (3/3)"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "3"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+
+1. h3 h5 2. h4 f6 3. Rh2 c6 4. a4 Rh6 5. e3 b5 6. Bc4 e5 7. Be6 e4 8. f4 dxe6 9.
+b4 Qd4 10. Qg4 Bd7 11. Qe2 Qxe3 12. a5 Qg3+ 13. Qf2 e3 14. Rh1 e2 15. Bb2 Qd3
+16. Ra4 Qe4 17. c4 Be7 18. cxb5 Qe5 19. g4 Qf5 20. a6 Nxa6 21. Bc3 g5 22. Qxe2
+Qxf4 23. Qd3 Bxb4 24. gxh5 g4 25. Bb2 Qb8 26. Kf2 Ba3 27. Rh3 Qd6 28. Bc3 Qf8
+29. Ne2 Qf7 30. Rb4 Rg6 31. Kg3 c5 32. Kh2 Ne7 33. Re3 cxb4 34. Qd5 Nc7 35. hxg6
+Nf5 36. Ba1 Bc8 37. Rb3 g3+ 38. Rxg3 Qe7 39. Rc3 Kf8 40. Rxc7 Ng7 41. Qg5 a5 42.
+Ng1 fxg5 43. Bc3 a4 44. Ra7 e5 45. Kg2 Qd8 46. Kg3 Qf6 47. Rc7 e4 48. Nf3 Qxc3
+49. Rb7 Ne6 50. Rd7 g4 51. Re7 e3 52. d3 b3 53. Nxc3 Nc7 54. Kf4 Bb4 55. Re8+
+Nxe8 56. Nd5 Nd6 57. g7+ Ke8 58. Nf6+ Ke7 59. Ke5 Bc3+ 60. Nd4 Bd2 61. b6 Ne4
+62. g8=Q Bc3 63. Nh5 Nd2 64. Qe6+ Kd8 65. Qd5+ Bd7 66. b7 Rc8 67. Qg2 Ba5 68.
+Qe2 Rc6 69. Ng7 Kc7 70. Nxb3 Rc3 71. Qh2 Bf5 72. b8=N Be6 73. Nc5 e2 74. Nca6+
+Kb6 75. Qg1+ Rc5+ 76. Kxe6 Nb1 77. Nh5 Bb4 78. Qxg4 Rc3 79. Nxb4 Ra3 80. Qf5
+e1=B 81. N4c6 Bg3 82. Nd8 Ra2 83. Nb7 Nd2 84. Nf4 Kc7 85. Ke5 Be1 *

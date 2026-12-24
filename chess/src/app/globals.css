@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light dark;
+  --background: #f6f8f5;
+  --foreground: #17211b;
+  --panel: #e9eee7;
+  --muted: #53625a;
+  --line: #b9c5bb;
+  --accent: #2b6242;
+  --accent-ink: #ffffff;
+  --danger: #a3271d;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #121815;
+    --foreground: #e6ece7;
+    --panel: #1c2520;
+    --muted: #a0afa5;
+    --line: #3c4a41;
+    --accent: #83c79d;
+    --accent-ink: #10251a;
+    --danger: #ff9d92;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-panel: var(--panel);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-danger: var(--danger);
+  --color-square-light: #e3ead9;
+  --color-square-dark: #a3bf9c;
+  --color-square-moved: #e6c65c;
+  --color-square-ink: #17211b;
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+}
+
+.piece-black {
+  color: #17211b;
+}
+
+.piece-white {
+  color: #ffffff;
+  -webkit-text-stroke: 0.05em #17211b;
+  paint-order: stroke fill;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
